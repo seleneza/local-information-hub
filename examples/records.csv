@@ -1,0 +1,5 @@
+id,date,source,site,channel,sender,subject,text,thread_id,topic_hint,category,url
+3e0af2e7f8d8a6de1b2bbd4fbdac6fd781fb82c0f02e7baea699c54356c7cb2e,2026-12-12T09:01:00+00:00,whatsapp,,demo-approved,,,CASE-101: please confirm the delivery date.,,,,
+701d21b3ad01657d8897ab54cc89c21c578a5f247b4e13ab50511149e1df15e5,2026-12-12T09:00:00+00:00,imessage,,demo-approved,,,CASE-101: delivery moved to Tuesday.,,,,
+7a49df4a6fb98ebe41a3f72480c1a280c098cab30bdd4eacd1fb450a06834ac6,2026-12-12T09:02:00+00:00,email,,demo-approved,,Fictional operations,"CASE-101: supplier confirms Wednesday, conflicting with the earlier message.",,,,
+f6158bb702b216908949d35b265bc2cb2388f94e545191869743c9a7aecbb4d6,2026-12-12T09:02:00+00:00,slack,,demo-approved,,Fictional operations,Separate staffing discussion; no case reference.,,,,

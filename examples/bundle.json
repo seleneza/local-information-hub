@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "messages": [
+    {
+      "channel": "demo-approved",
+      "id": "3e0af2e7f8d8a6de1b2bbd4fbdac6fd781fb82c0f02e7baea699c54356c7cb2e",
+      "instance": "synthetic-instance",
+      "quality": "text_available",
+      "source": "whatsapp",
+      "source_id": "demo-wa-1",
+      "subject": "",
+      "text": "CASE-101: please confirm the delivery date.",
+      "timestamp": "2026-12-12T09:01:00+00:00"
+    },
+    {
+      "channel": "demo-approved",
+      "id": "701d21b3ad01657d8897ab54cc89c21c578a5f247b4e13ab50511149e1df15e5",
+      "instance": "synthetic-instance",
+      "quality": "text_available",
+      "source": "imessage",
+      "source_id": "demo-im-1",
+      "subject": "",
+      "text": "CASE-101: delivery moved to Tuesday.",
+      "timestamp": "2026-12-12T09:00:00+00:00"
+    },
+    {
+      "channel": "demo-approved",
+      "id": "7a49df4a6fb98ebe41a3f72480c1a280c098cab30bdd4eacd1fb450a06834ac6",
+      "instance": "synthetic-instance",
+      "quality": "text_available",
+      "source": "email",
+      "source_id": "demo-email-1",
+      "subject": "Fictional operations",
+      "text": "CASE-101: supplier confirms Wednesday, conflicting with the earlier message.",
+      "timestamp": "2026-12-12T09:02:00+00:00"
+    },
+    {
+      "channel": "demo-approved",
+      "id": "f6158bb702b216908949d35b265bc2cb2388f94e545191869743c9a7aecbb4d6",
+      "instance": "synthetic-instance",
+      "quality": "text_available",
+      "source": "slack",
+      "source_id": "demo-slack-1",
+      "subject": "Fictional operations",
+      "text": "Separate staffing discussion; no case reference.",
+      "timestamp": "2026-12-12T09:02:00+00:00"
+    }
+  ],
+  "candidate_links": [
+    {
+      "left": "3e0af2e7f8d8a6de1b2bbd4fbdac6fd781fb82c0f02e7baea699c54356c7cb2e",
+      "right": "701d21b3ad01657d8897ab54cc89c21c578a5f247b4e13ab50511149e1df15e5",
+      "reason": "shared_explicit_reference",
+      "references": [
+        "CASE-101"
+      ],
+      "review_required": true
+    },
+    {
+      "left": "3e0af2e7f8d8a6de1b2bbd4fbdac6fd781fb82c0f02e7baea699c54356c7cb2e",
+      "right": "7a49df4a6fb98ebe41a3f72480c1a280c098cab30bdd4eacd1fb450a06834ac6",
+      "reason": "shared_explicit_reference",
+      "references": [
+        "CASE-101"
+      ],
+      "review_required": true
+    },
+    {
+      "left": "701d21b3ad01657d8897ab54cc89c21c578a5f247b4e13ab50511149e1df15e5",
+      "right": "7a49df4a6fb98ebe41a3f72480c1a280c098cab30bdd4eacd1fb450a06834ac6",
+      "reason": "shared_explicit_reference",
+      "references": [
+        "CASE-101"
+      ],
+      "review_required": true
+    }
+  ]
+}
