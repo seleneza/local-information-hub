@@ -1,5 +1,11 @@
 # Local Information Hub
 
+## Operational purpose and my role
+
+**Centralising scattered information for clearer operational follow-through.**
+
+I defined how information from separate channels should be collected, structured and traced back to its source, then iterated on a local collection workflow with AI-assisted implementation. The aim is to give downstream reporting a consistent starting point and make related discussions easier to review.
+
 **One operational subject can be discussed in a message thread, revisited by email and updated in a team channel. This project centralises those records while preserving their source and differences.**
 
 A local, script-based collection layer with a shared output contract. It can feed a scripted dashboard or a separate, explicitly approved AI-assisted review workflow. It contains no dashboard and makes no model calls.
@@ -8,7 +14,7 @@ A local, script-based collection layer with a shared output contract. It can fee
 
 The underlying operating context used local desktop message access where an appropriate approved connector was unavailable. Reading selected local records avoids introducing an external message-processing service. This is a deployment decision, not a claim that all platforms lack APIs or that local storage alone guarantees security.
 
-My role was to define the operational need, authorised scope and downstream uses, and iterate on the workflow with AI-assisted technical implementation. This repository is a fresh, simplified reconstruction for portfolio review, informed by inspected local read-only collector patterns. It is not a copy of the production system or proof of four live integrations.
+This repository is a fresh, simplified reconstruction for portfolio review, informed by inspected local read-only collector patterns. It is not a copy of the production system or proof of four live integrations.
 
 ## Run the complete fictional example
 
