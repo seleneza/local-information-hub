@@ -63,7 +63,7 @@ flowchart LR
 - **Repeatable ingestion:** unchanged messages do not create new rows; changed content updates the existing record. This is current-state storage, not a complete revision-history archive.
 - **Conservative recouping:** messages from different platforms sharing an explicit `CASE-123` reference receive candidate links. All links require review; there is no semantic or fuzzy matching claim.
 - **Traceability:** records retain source IDs, timestamps, channel and quality flags. An undated message remains undated; timestamps without a timezone are rejected.
-- **Independent consumers:** `bundle.json` preserves correlation evidence. `records.csv` can be consumed by the [operations dashboard](https://github.com/seleneza/local-operations-triage).
+- **Independent consumers:** `bundle.json` preserves correlation evidence. `records.csv` can be consumed by the [operations dashboard](https://github.com/seleneza/local-operations-dashboard).
 
 ## Files to inspect
 
